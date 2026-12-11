@@ -11,3 +11,4 @@ This repository holds the notebook behind the paper "One Direction or Two? Desig
 - Author hub: https://kadjimonn-cell.github.io/
 
 Keywords: named entity recognition, NER, BIO tagging, sequence labeling, LSTM, bidirectional LSTM, TensorFlow, Keras, parameter analysis
+🇺🇸 Permanent record (DOI): https://doi.org/10.5281/zenodo.25059201 🇺🇸

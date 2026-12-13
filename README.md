@@ -7,7 +7,7 @@ This repository holds the notebook behind the paper. Two named entity recognitio
 
 ## Links
 
-- Paper, DOI 10.5281/zenodo.25059201: https://doi.org/10.5281/zenodo.25059201
+- Paper, DOI 10.5281/zenodo.25167436: https://doi.org/10.5281/zenodo.25167436
 - Notebook on Google Colab: https://colab.research.google.com/drive/14NZSPRuYUgNc1VxegukK_G0O4Wlh8HJQ?usp=sharing
 - LinkedIn article: https://www.linkedin.com/pulse/one-direction-two-designing-inspecting-lstm-named-adjimon-kouatonou--nybvc/
 - Newsletter: https://www.linkedin.com/pulse/one-direction-two-designing-lstm-architectures-named-kouatonou--fw3wc/

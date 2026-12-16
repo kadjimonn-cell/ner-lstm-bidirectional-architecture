@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "One Direction or Two? Designing and Inspecting LSTM Architectures for Token-Level Named Entity Recognition"
+type: dataset
+authors:
+  - family-names: "Kouatonou"
+    given-names: "Adjimon"
+    orcid: "https://orcid.org/0009-0005-5500-4919"
+    affiliation: "Mercy University"
+doi: "10.5281/zenodo.25167436"
+url: "https://doi.org/10.5281/zenodo.25167436"
+repository-code: "https://github.com/kadjimonn-cell/ner-lstm-bidirectional-architecture"
+date-released: "2026-12-13"
+license: CC-BY-4.0
+version: "2.0"
+keywords:
+  - named entity recognition
+  - BIO tagging
+  - sequence labeling
+  - LSTM
+  - bidirectional LSTM
+  - TensorFlow
+  - Keras
+  - neural architecture
+  - parameter analysis
+abstract: "Research Paper No. 01 by Adjimon Kouatonou, MBA, Mercy University. Model A (unidirectional LSTM) has 673,479 trainable parameters; Model B (bidirectional LSTM) has 706,951 (+33,472, +4.97%). The 640,000-parameter embedding is 95.0% of Model A and 90.5% of Model B. Both return (4, 40, 7) in TensorFlow 2.21. Neither model was trained; no accuracy claim."

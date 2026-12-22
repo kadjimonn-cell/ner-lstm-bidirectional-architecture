@@ -7,8 +7,8 @@ authors:
     given-names: "Adjimon"
     orcid: "https://orcid.org/0009-0005-5500-4919"
     affiliation: "Mercy University"
-doi: "10.5281/zenodo.25167436"
-url: "https://doi.org/10.5281/zenodo.25167436"
+doi: "10.5281/zenodo.25428359"
+url: "https://doi.org/10.5281/zenodo.25428359"
 repository-code: "https://github.com/kadjimonn-cell/ner-lstm-bidirectional-architecture"
 date-released: "2026-12-13"
 license: CC-BY-4.0
